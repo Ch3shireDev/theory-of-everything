@@ -82,8 +82,9 @@ a wszystko, co jest spekulacją projektu, musi być wyraźnie oznaczone.
   każdy kończy się werdyktem ✅ / 🟡 / ❌. Błędy znalezione we
   wcześniejszych rozdziałach poprawiamy jawnie (ramka „⚠️ Korekta”), nie
   po cichu.
-- Nie publikujemy numerologii (wzorów liczbowych bez mechanizmu). Każdy nowy krok poszukiwań dopisuj do tabeli
-  „Dziennik poszukiwań” (data, krok, wynik) i aktualizuj plan prac.
+- Nie publikujemy numerologii (wzorów liczbowych bez mechanizmu).
+- Każdy nowy krok poszukiwań dopisuj do tabeli „Dziennik poszukiwań”
+  w rozdziale 9 (data, krok, wynik).
 - Wyniki negatywne też zapisujemy — jeśli coś obala H, piszemy to wprost.
 - Obliczenia numeryczne: skrypty w `skrypty/` (Python + numpy/matplotlib),
   wykresy zapisywane jako SVG do `assets/img/`, z przezroczystym tłem i

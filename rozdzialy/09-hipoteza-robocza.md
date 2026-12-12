@@ -208,6 +208,9 @@ $$
 | 2026-12-12 | Eksperyment 3: hamiltonian splątania ([rozdz. 11]({{ '/rozdzialy/hamiltonian-splatania/' | relative_url }})) | ✅ BW/Unruh na sieci z dokładnością < 1% |
 | 2026-12-12 | Eksperyment 4: gatunki pól ([rozdz. 12]({{ '/rozdzialy/gatunki/' | relative_url }})) | ✅ addytywność; powierzchnia Fermiego łamie prawo pola; $$\varepsilon \sim$$ 3–12 $$\ell_P$$ |
 | 2026-12-12 | Analiza: problem Lorentza ([rozdz. 13]({{ '/rozdzialy/problem-lorentza/' | relative_url }})) | ❌ naiwna wersja H wykluczona → **rewizja do H′** |
+| 2026-12-12 | Korekta rozdz. 10 (chiralność dubletów pseudorzeczywistych) | ⚠️ wynik utrzymany po dodaniu warunku mas przez Higgsa |
+| 2026-12-12 | Próby rozwiązania problemów otwartych ([rozdz. 15–21]({{ '/rozdzialy/wybor-grupy/' | relative_url }})) | grupa SM minimalna 🟡; $$\nu_R$$ + $$B-L$$ ✅; hierarchia, CP, DM 🟡; parametry ❌ |
+| 2026-12-12 | Model minimalny H′ ([rozdz. 22]({{ '/rozdzialy/nowy-bilans/' | relative_url }})) | 8 przewidywań; najbliższy test: DESI |
 
 ## 9.9. Plan dalszych prac
 
