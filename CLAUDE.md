@@ -70,3 +70,18 @@ a wszystko, co jest spekulacją projektu, musi być wyraźnie oznaczone.
   zrobił Claude — wszystkie commity są autorstwa użytkownika.
 - Wiadomości commitów po polsku, krótko, w trybie „co zmieniono”.
 - Po pushu sprawdź build: `gh run list --limit 1` / `gh run watch`.
+
+## Poszukiwania (rozdział 9 i dalej)
+
+- Rozdziały 0–8 to ustalona fizyka; **rozdział 9 to hipoteza robocza H**
+  i jej dziennik. Każdy nowy krok poszukiwań dopisuj do tabeli
+  „Dziennik poszukiwań” (data, krok, wynik) i aktualizuj plan prac.
+- Wyniki negatywne też zapisujemy — jeśli coś obala H, piszemy to wprost.
+- Obliczenia numeryczne: skrypty w `skrypty/` (Python + numpy/matplotlib),
+  wykresy zapisywane jako SVG do `assets/img/`, z przezroczystym tłem i
+  szarym tekstem (`#808080`), żeby działały w trybie jasnym i ciemnym.
+  Kolory serii: `#257de0`, `#f47230`, `#00b894` (w tej kolejności);
+  dla serii uporządkowanych — odcienie jednego niebieskiego.
+  Każdy wykres ma obok tabelę z liczbami.
+- Linkując skrypt w tekście, używaj pełnego URL do GitHuba
+  (`https://github.com/Ch3shireDev/theory-of-everything/blob/master/...`).
