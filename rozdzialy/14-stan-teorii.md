@@ -4,6 +4,12 @@ title: "Rozdział 14: Stan teorii — bilans"
 permalink: /rozdzialy/stan-teorii/
 ---
 
+> **Aktualizacja:** to jest bilans po części II. Po próbach rozwiązania
+> otwartych problemów (rozdziały 15–21) aktualny bilans jest w
+> [rozdziale 22]({{ '/rozdzialy/nowy-bilans/' | relative_url }}). W
+> szczególności przewidywanie „ciemna energia jest dokładnie stała” ma teraz
+> dwa warianty (rozdział 20).
+
 Czas na uczciwe podsumowanie. Czy mamy „teorię wszystkiego”? **Nie.** Mamy
 coś skromniejszego, ale konkretnego: jedną linię rozumowania, która z
 kilku zasad odtwarza całą znaną fizykę fundamentalną poza grawitacją

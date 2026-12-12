@@ -18,8 +18,9 @@ nikt nie ma dziś działającej kwantowej teorii grawitacji).
 > tylko ułożona tak, żeby jedno wynikało z drugiego. Rozdziały 9–13 to
 > właściwe poszukiwania: nasza hipoteza robocza (oznaczona **🧪**) i
 > eksperymenty numeryczne, które ją testują — łącznie z jednym wynikiem
-> negatywnym. Rozdział 14 to bilans. **Krótka wersja wyników: zacznij od
-> [rozdziału 14]({{ '/rozdzialy/stan-teorii/' | relative_url }}).**
+> negatywnym. Rozdział 14 to bilans po części II, a rozdziały 15–21 to próby
+> rozwiązania otwartych problemów. **Krótka wersja wyników: zacznij od
+> [rozdziału 22]({{ '/rozdzialy/nowy-bilans/' | relative_url }}).**
 
 ## Główna myśl w jednym akapicie
 
@@ -51,6 +52,15 @@ grawitacja.
 | [12. Ile splątania daje każde pole?]({{ '/rozdzialy/gatunki/' | relative_url }}) | addytywność, warunek „bez powierzchni Fermiego”, rozmiar ziarna przestrzeni | obliczenia numeryczne | 🧪 ✅ |
 | [13. Problem Lorentza]({{ '/rozdzialy/problem-lorentza/' | relative_url }}) | wykluczenie naiwnej wersji H, hipoteza H′ | ograniczenia obserwacyjne | 🧪 ❌→H′ |
 | [14. Stan teorii]({{ '/rozdzialy/stan-teorii/' | relative_url }}) | bilans: postulaty, wyniki, przewidywania, czego brakuje | wszystko | — |
+| **Część III: próby rozwiązania** | | | |
+| [15. Dlaczego SU(3)×SU(2)×U(1)?]({{ '/rozdzialy/wybor-grupy/' | relative_url }}) | grupa SM jako minimalna spośród 14 grup | skan symboliczny | 🟡 |
+| [16. Dlaczego trzy generacje?]({{ '/rozdzialy/liczba-generacji/' | relative_url }}) | 3 = minimum z łamaniem CP | liczenie faz | 🟡 |
+| [17. Neutrina i przewaga materii]({{ '/rozdzialy/neutrina/' | relative_url }}) | $$\nu_R$$, lokalne $$B-L$$, huśtawka, leptogeneza | anomalie (obliczone) | ✅ |
+| [18. Problem hierarchii]({{ '/rozdzialy/hierarchia/' | relative_url }}) | masy z transmutacji, ograniczenie $$10^7$$ GeV | konforemność | 🟡 |
+| [19. Silny CP i ciemna materia]({{ '/rozdzialy/ciemna-materia/' | relative_url }}) | aksjon vs neutrino keV; napięcie z rozdz. 18 | rachunki | 🟡 |
+| [20. Stała kosmologiczna]({{ '/rozdzialy/stala-kosmologiczna/' | relative_url }}) | $$\rho_\Lambda \sim M_P^2H_0^2$$, konfrontacja z DESI | holografia | 🟡/❌ |
+| [21. Parametry]({{ '/rozdzialy/parametry/' | relative_url }}) | pułapka numerologii (Koide) | — | ❌ |
+| [22. Nowy bilans]({{ '/rozdzialy/nowy-bilans/' | relative_url }}) | model minimalny H′, 8 przewidywań | wszystko | — |
 
 ## Jak czytać
 

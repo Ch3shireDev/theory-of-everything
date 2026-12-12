@@ -75,8 +75,14 @@ a wszystko, co jest spekulacją projektu, musi być wyraźnie oznaczone.
 
 - Rozdziały 0–8 to ustalona fizyka; **rozdział 9 to hipoteza robocza H**
   i jej dziennik; rozdziały 10–13 to eksperymenty; **aktualna wersja
-  hipotezy to H′** (rozdz. 13), a bilans całości jest w rozdziale 14 —
-  po każdym nowym wyniku zaktualizuj tabele w rozdziale 14. Każdy nowy krok poszukiwań dopisuj do tabeli
+  hipotezy to H′** (rozdz. 13), bilans po części II jest w rozdziale 14,
+  a **aktualny bilans (model minimalny H′) w rozdziale 22** — po każdym
+  nowym wyniku zaktualizuj tabele w rozdziale 22.
+- Rozdziały 15–21 (część III) to próby rozwiązania otwartych problemów;
+  każdy kończy się werdyktem ✅ / 🟡 / ❌. Błędy znalezione we
+  wcześniejszych rozdziałach poprawiamy jawnie (ramka „⚠️ Korekta”), nie
+  po cichu.
+- Nie publikujemy numerologii (wzorów liczbowych bez mechanizmu). Każdy nowy krok poszukiwań dopisuj do tabeli
   „Dziennik poszukiwań” (data, krok, wynik) i aktualizuj plan prac.
 - Wyniki negatywne też zapisujemy — jeśli coś obala H, piszemy to wprost.
 - Obliczenia numeryczne: skrypty w `skrypty/` (Python + numpy/matplotlib),
