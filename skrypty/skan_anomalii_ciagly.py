@@ -44,7 +44,12 @@ for k in range(1, 7):
                 verdict.append("trywialne (Y=0)")
                 continue
             fields = list(zip(combo, num))
-            pairs = any(((-a, d2), -yy) in fields for (a, d2), yy in fields)
+            pairs = False
+            for i, ((a, d2), yy) in enumerate(fields):
+                others = fields[:i] + fields[i + 1:]
+                if ((-a, d2), -yy) in others:
+                    pairs = True
+            # (1,1,0) rzeczywisty -> masa Majorany; pojedynczy (1,2,0) pseudorzeczywisty -> chiralny
             selfc = any(a == 0 and d2 == 1 and yy == 0 for (a, d2), yy in fields)
             verdict.append("niechiralne" if (pairs or selfc) else f"CHIRALNE {vals}")
         results.append((sum(dims), combo, verdict))

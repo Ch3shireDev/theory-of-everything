@@ -41,6 +41,16 @@ Warunki, które zbiór musi spełnić:
    jak w P6. Chiralność to warunek, żeby materia w ogóle *była* lekka.
 4. **Nietrywialność**: wszystkie trzy grupy działają na coś, a $$Y \neq 0$$
    dla przynajmniej jednego pola.
+5. **Masy przez Higgsa**: istnieje jeden dublet Higgsa, przez który
+   *każdy* fermion może dostać masę (człon Yukawy). Bez tego niektóre
+   naładowane fermiony byłyby bezmasowe, a takich w przyrodzie nie ma.
+
+> **⚠️ Korekta (wprowadzona w rozdziale 15).** Pierwsza wersja tego rozdziału
+> miała błąd w warunku 3: pojedynczy dublet $$(1, 2)$$ z $$Y = 0$$ był liczony
+> jako „niechiralny”. W rzeczywistości jego masa jest **zabroniona**
+> (reprezentacja pseudorzeczywista), więc jest chiralny. Po poprawce bez
+> warunku 5 istnieje mniejszy, egzotyczny zbiór z 14 fermionami
+> (sekcja 10.3). Warunek 5 go eliminuje. Wnioski poniżej są już poprawione.
 
 ## 10.2. Skan na siatce ładunków
 
@@ -48,10 +58,11 @@ Skrypt
 [`skrypty/skan_anomalii.py`](https://github.com/Ch3shireDev/theory-of-everything/blob/master/skrypty/skan_anomalii.py)
 przegląda wszystkie zbiory do 6 multipletów, z hiperładunkami
 $$Y \in \{-2, -\tfrac{11}{6}, \dots, \tfrac{11}{6}, 2\}$$ (krok $$1/6$$), i
-sprawdza warunki 1–4 w dokładnej arytmetyce całkowitej.
+sprawdza warunki 1–5 w dokładnej arytmetyce całkowitej (warunek 5 —
+opcja `--higgs`).
 
-**Wynik.** Najmniejszy zbiór ma **15 fermionów Weyla** i jest
-**jedyny** (z dokładnością do sprzężenia wszystkich pól naraz i
+**Wynik.** Najmniejszy zbiór spełniający 1–5 ma **15 fermionów Weyla** i
+jest **jedyny** (z dokładnością do sprzężenia wszystkich pól naraz i
 przeskalowania $$Y$$):
 
 | Pole | $$SU(3)$$ | $$SU(2)$$ | $$Y$$ (znaleziony) | $$Y$$ (po skalowaniu ×½) | w SM |
@@ -63,7 +74,7 @@ przeskalowania $$Y$$):
 | 5 | 1 | 1 | $$2$$ | $$1$$ | $$e^c$$ |
 
 To jest **dokładnie jedna generacja Modelu Standardowego**. Komputer jej nie
-znał — znalazł ją sam z warunków 1–4. Następne rozwiązania mają już
+znał — znalazł ją sam z warunków 1–5. Następne rozwiązania mają już
 16 fermionów (np. warianty z dwoma naładowanymi singletami zamiast jednego).
 
 ## 10.3. A może mniejsze rozwiązanie ma „dziwne” ładunki?
@@ -77,13 +88,23 @@ warunki niezależne od $$Y$$ ([SU(3)]³, Witten, nietrywialność) — jest ich
 9 — i rozwiązuje układ równań anomalii **symbolicznie, dla dowolnych
 rzeczywistych $$Y$$**.
 
-**Wynik:** we wszystkich 9 przypadkach każde rozwiązanie jest
-niechiralne (pola łączą się w pary lustrzane). **Nie ma mniejszego
-chiralnego zbioru, nawet przy dowolnych ładunkach.**
+**Wynik:** 7 z 9 przypadków ma tylko rozwiązania niechiralne (pola łączą
+się w pary lustrzane). Dwa przypadki (wzajemnie sprzężone, 14 fermionów)
+są chiralne:
+
+$$
+(3, 2, 0),\quad (1, 2, 0),\quad (\bar 3, 1, +y),\quad (\bar 3, 1, -y).
+$$
+
+To dziwny świat: hiperładunek w ogóle nie działa na dublety, a dublet
+„leptonowy” $$(1,2,0)$$ nie ma partnera-singletu, więc **nie może dostać
+masy od Higgsa** — zostałby bezmasową naładowaną cząstką. Warunek 5 go
+odrzuca (sprawdzone też w ogólniejszym skanie w rozdziale 15).
 
 > **Wniosek 10-A.** W klasie reprezentacji z 10.1 (do 6 multipletów)
 > generacja Modelu Standardowego to **jedyny najmniejszy** chiralny zbiór
-> fermionów wolny od anomalii. Jej hiperładunki — a więc ładunki
+> fermionów wolny od anomalii, w którym wszystkie fermiony mogą dostać masę
+> od jednego dubletu Higgsa. Jej hiperładunki — a więc ładunki
 > elektryczne $$+\tfrac23$$, $$-\tfrac13$$, $$-1$$, $$0$$ — są **wyznaczone**
 > (z dokładnością do wspólnej skali, którą ustala $$Y_H = 1/2$$).
 

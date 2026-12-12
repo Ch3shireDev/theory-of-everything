@@ -63,7 +63,18 @@ def scan(Nc, kmax):
                 # chiralność
                 cnt = Counter(fields)
                 conj = lambda f: ((-f[0][0], f[0][1]), -f[1])
-                if any(conj(f) in cnt for f in cnt):
+                # para (R, Rbar, -y) może dostać masę -> niechiralne.
+                # Pole samosprzężone: singlet (1,1,0) jest rzeczywisty (masa Majorany
+                # dozwolona); dublet (1,2,0) jest pseudorzeczywisty — pojedynczy NIE może
+                # mieć masy (chiralny), dwa egzemplarze już tak.
+                def vectorlike(f):
+                    c = conj(f)
+                    if c != f:
+                        return c in cnt
+                    if f[0] == (0, 1):
+                        return True
+                    return cnt[f] >= 2
+                if any(vectorlike(f) for f in cnt):
                     continue
                 # wspólny dzielnik y -> normalizacja nie ma znaczenia; zapisz
                 found.append((sum(dims), fields))
