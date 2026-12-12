@@ -1,0 +1,96 @@
+:root {
+  --fg: #1d1f23;
+  --muted: #5f6670;
+  --bg: #fdfcf9;
+  --accent: #2f5d8a;
+  --box: #f1efe8;
+  --line: #ddd8cc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e4e2dc;
+    --muted: #9aa0a8;
+    --bg: #17191c;
+    --accent: #8ab4e0;
+    --box: #22252a;
+    --line: #34383f;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+  line-height: 1.65;
+}
+a { color: var(--accent); }
+.site-header, .content, .pager, .site-footer {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1.5rem;
+  padding-top: 1.25rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--line);
+  font-family: system-ui, sans-serif;
+  font-size: .85rem;
+}
+.site-title { font-weight: 600; text-decoration: none; color: var(--fg); }
+.toc summary { cursor: pointer; color: var(--accent); }
+.toc ol { margin: .5rem 0 0; padding-left: 1.4rem; }
+.toc li.active a { font-weight: 600; color: var(--fg); }
+h1, h2, h3 { line-height: 1.25; font-family: system-ui, sans-serif; }
+h1 { font-size: 1.8rem; margin-top: 2rem; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; padding-bottom: .2rem; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin-top: 1.8rem; }
+blockquote {
+  margin: 1.5rem 0;
+  padding: .75rem 1rem;
+  background: var(--box);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+}
+blockquote p:first-child { margin-top: 0; }
+blockquote p:last-child { margin-bottom: 0; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 1rem 0; }
+th, td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+th { background: var(--box); }
+code { font-size: .85em; }
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-top: 1px solid var(--line);
+  font-family: system-ui, sans-serif;
+}
+.pager a {
+  display: flex;
+  flex-direction: column;
+  max-width: 48%;
+  padding: .6rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  text-decoration: none;
+}
+.pager a:hover { background: var(--box); }
+.pager a span { font-size: .75rem; color: var(--muted); }
+.pager .next { margin-left: auto; text-align: right; }
+.site-footer {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: .8rem;
+}

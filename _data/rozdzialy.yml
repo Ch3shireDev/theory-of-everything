@@ -1,0 +1,10 @@
+# Kolejność rozdziałów. Nawigacja "poprzedni / następny" i spis treści
+# generują się z tej listy.
+- title: "Wstęp"
+  url: /
+- title: "Rozdział 0: Zasady gry"
+  url: /rozdzialy/zasady/
+- title: "Rozdział 1: Mechanika kwantowa"
+  url: /rozdzialy/mechanika-kwantowa/
+- title: "Rozdział 2: Elektromagnetyzm"
+  url: /rozdzialy/elektromagnetyzm/

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'pl' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script>
+    window.MathJax = {
+      tex: { tags: 'ams' },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+{%- assign chapters = site.data.rozdzialy -%}
+{%- assign current = -1 -%}
+{%- for ch in chapters -%}
+  {%- if ch.url == page.url -%}{%- assign current = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign prev_i = current | minus: 1 -%}
+{%- assign next_i = current | plus: 1 -%}
+
+<header class="site-header">
+  <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <details class="toc">
+    <summary>Spis treści</summary>
+    <ol start="0">
+      {%- for ch in chapters -%}
+        {%- unless forloop.first %}
+        <li{% if forloop.index0 == current %} class="active"{% endif %}><a href="{{ ch.url | relative_url }}">{{ ch.title }}</a></li>
+        {%- endunless -%}
+      {%- endfor %}
+    </ol>
+  </details>
+</header>
+
+<main class="content">
+  {%- if page.title and current != 0 %}
+  <h1 class="page-title">{{ page.title }}</h1>
+  {%- endif %}
+  {{ content }}
+</main>
+
+{%- if current >= 0 %}
+<nav class="pager">
+  {%- if prev_i >= 0 -%}
+    {%- assign p = chapters[prev_i] %}
+    <a class="prev" href="{{ p.url | relative_url }}"><span>← poprzedni</span>{{ p.title }}</a>
+  {%- else %}
+    <span></span>
+  {%- endif -%}
+  {%- if next_i < chapters.size -%}
+    {%- assign n = chapters[next_i] %}
+    <a class="next" href="{{ n.url | relative_url }}"><span>następny →</span>{{ n.title }}</a>
+  {%- endif %}
+</nav>
+{%- endif %}
+
+<footer class="site-footer">
+  Eksperyment myślowy · <a href="https://github.com/Ch3shireDev/theory-of-everything">źródła na GitHubie</a>
+</footer>
+</body>
+</html>

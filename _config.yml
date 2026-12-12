@@ -1,0 +1,12 @@
+title: "Teoria Wszystkiego — eksperyment"
+description: "Próba wyprowadzenia całej fizyki fundamentalnej z kilku zasad. Prostym językiem."
+lang: pl
+url: "https://ch3shiredev.github.io"
+baseurl: "/theory-of-everything"
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  auto_ids: true
+exclude:
+  - CLAUDE.md
+  - README.md
