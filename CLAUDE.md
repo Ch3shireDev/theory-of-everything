@@ -74,7 +74,9 @@ a wszystko, co jest spekulacją projektu, musi być wyraźnie oznaczone.
 ## Poszukiwania (rozdział 9 i dalej)
 
 - Rozdziały 0–8 to ustalona fizyka; **rozdział 9 to hipoteza robocza H**
-  i jej dziennik. Każdy nowy krok poszukiwań dopisuj do tabeli
+  i jej dziennik; rozdziały 10–13 to eksperymenty; **aktualna wersja
+  hipotezy to H′** (rozdz. 13), a bilans całości jest w rozdziale 14 —
+  po każdym nowym wyniku zaktualizuj tabele w rozdziale 14. Każdy nowy krok poszukiwań dopisuj do tabeli
   „Dziennik poszukiwań” (data, krok, wynik) i aktualizuj plan prac.
 - Wyniki negatywne też zapisujemy — jeśli coś obala H, piszemy to wprost.
 - Obliczenia numeryczne: skrypty w `skrypty/` (Python + numpy/matplotlib),

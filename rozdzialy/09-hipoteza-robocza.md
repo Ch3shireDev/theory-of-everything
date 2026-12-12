@@ -204,10 +204,19 @@ $$
 |---|---|---|
 | 2026-12-12 | Sformułowanie hipotezy H | ten rozdział |
 | 2026-12-12 | Eksperyment 1: prawo pola dla swobodnych fermionów 2D | ✅ potwierdzone; $$\eta$$ nieuniwersalne; $$\ell_P \sim$$ stała sieci |
+| 2026-12-12 | Eksperyment 2: skan anomalii ([rozdz. 10]({{ '/rozdzialy/skan-anomalii/' | relative_url }})) | ✅ generacja SM = jedyny minimalny chiralny zbiór; $$N_c = 3$$ |
+| 2026-12-12 | Eksperyment 3: hamiltonian splątania ([rozdz. 11]({{ '/rozdzialy/hamiltonian-splatania/' | relative_url }})) | ✅ BW/Unruh na sieci z dokładnością < 1% |
+| 2026-12-12 | Eksperyment 4: gatunki pól ([rozdz. 12]({{ '/rozdzialy/gatunki/' | relative_url }})) | ✅ addytywność; powierzchnia Fermiego łamie prawo pola; $$\varepsilon \sim$$ 3–12 $$\ell_P$$ |
+| 2026-12-12 | Analiza: problem Lorentza ([rozdz. 13]({{ '/rozdzialy/problem-lorentza/' | relative_url }})) | ❌ naiwna wersja H wykluczona → **rewizja do H′** |
 
 ## 9.9. Plan dalszych prac
 
-Konkretne zadania, od najłatwiejszych:
+> **Aktualizacja:** zadania 1, 2 (w wersji: test BW), 4 i 5 (częściowo)
+> zostały wykonane w rozdziałach 10–13; zadanie 3 zastąpiła analiza w
+> rozdziale 13, która doprowadziła do rewizji hipotezy (H → H′). Aktualny
+> stan i nowa lista zadań: [rozdział 14]({{ '/rozdzialy/stan-teorii/' | relative_url }}).
+
+Pierwotna lista zadań:
 
 1. **Gatunki.** Policzyć $$\eta$$ dla $$N$$ niezależnych pól w modelu z 9.3 i
    sprawdzić $$\eta \propto N$$; potem dodać oddziaływania między nimi i zobaczyć,

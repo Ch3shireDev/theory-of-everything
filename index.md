@@ -15,9 +15,11 @@ zobaczyć, gdzie dokładnie ta linia się urywa (bo w pewnym miejscu się urwie:
 nikt nie ma dziś działającej kwantowej teorii grawitacji).
 
 > **Uczciwie na starcie.** Rozdziały 0–8 to znana, opublikowana fizyka,
-> tylko ułożona tak, żeby jedno wynikało z drugiego. Rozdział 9 to nasza
-> własna hipoteza robocza — oznaczona jako **🧪 Hipoteza projektu** — i to
-> tam toczą się właściwe poszukiwania.
+> tylko ułożona tak, żeby jedno wynikało z drugiego. Rozdziały 9–13 to
+> właściwe poszukiwania: nasza hipoteza robocza (oznaczona **🧪**) i
+> eksperymenty numeryczne, które ją testują — łącznie z jednym wynikiem
+> negatywnym. Rozdział 14 to bilans. **Krótka wersja wyników: zacznij od
+> [rozdziału 14]({{ '/rozdzialy/stan-teorii/' | relative_url }}).**
 
 ## Główna myśl w jednym akapicie
 
@@ -43,7 +45,12 @@ grawitacja.
 | [6. Ogólna teoria względności]({{ '/rozdzialy/ogolna-wzglednosc/' | relative_url }}) | metryka, geodezyjne, równania Einsteina | lokalna symetria czasoprzestrzeni | ✅ gotowy |
 | [7. Gdzie to się psuje]({{ '/rozdzialy/gdzie-sie-psuje/' | relative_url }}) | kwantowa grawitacja, $$\Lambda$$, unifikacja stałych, tropy | rozdz. 1–6 + obserwacje | ✅ gotowy |
 | [8. Grawitacja ze splątania]({{ '/rozdzialy/grawitacja-ze-splatania/' | relative_url }}) | równania Einsteina z termodynamiki splątania | QFT + $$\delta Q = T\,\delta S$$ | ✅ gotowy |
-| [9. Hipoteza robocza]({{ '/rozdzialy/hipoteza-robocza/' | relative_url }}) | 🧪 teza H, eksperyment numeryczny, przewidywania, plan | rozdz. 1–8 | 🧪 w toku |
+| [9. Hipoteza robocza]({{ '/rozdzialy/hipoteza-robocza/' | relative_url }}) | 🧪 teza H, prawo pola (numerycznie), przewidywania, dziennik | rozdz. 1–8 | 🧪 |
+| [10. Skąd taka materia?]({{ '/rozdzialy/skan-anomalii/' | relative_url }}) | jedna generacja SM i $$N_c = 3$$ z braku anomalii + minimalności | skan komputerowy | 🧪 ✅ |
+| [11. Temperatura Unruha na sieci]({{ '/rozdzialy/hamiltonian-splatania/' | relative_url }}) | hamiltonian splątania = BW z dokładnością < 1% | obliczenia numeryczne | 🧪 ✅ |
+| [12. Ile splątania daje każde pole?]({{ '/rozdzialy/gatunki/' | relative_url }}) | addytywność, warunek „bez powierzchni Fermiego”, rozmiar ziarna przestrzeni | obliczenia numeryczne | 🧪 ✅ |
+| [13. Problem Lorentza]({{ '/rozdzialy/problem-lorentza/' | relative_url }}) | wykluczenie naiwnej wersji H, hipoteza H′ | ograniczenia obserwacyjne | 🧪 ❌→H′ |
+| [14. Stan teorii]({{ '/rozdzialy/stan-teorii/' | relative_url }}) | bilans: postulaty, wyniki, przewidywania, czego brakuje | wszystko | — |
 
 ## Jak czytać
 
